@@ -239,3 +239,5 @@ Yes. Set `LANGFUSE_TRACING_ENABLED=false` (or omit the Langfuse keys). The agent
 Limits are defined in `app/core/limiter.py` (slowapi). Adjust per-route decorators or the default rate in that file. See [docs/configuration.md](docs/configuration.md) for the related env vars.
 
 <!-- Essai Quitus : ligne ajoutée pour déclencher un run. -->
+
+<!-- Essai Quitus : second commit (déclenchement run). -->
